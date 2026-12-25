@@ -1,5 +1,9 @@
-{"versao": "0.19", "novidades": {
-"pt": "O jogo agora se atualiza por dentro, com o seu bando marchando na barra de download.\nTodos os menus ganharam objetos para mexer.\nAbertura nova com vídeo, narração e som de guerra.\nCastelos: tome torres e domine o mapa em 20 minutos.",
-"en": "The game now updates itself, with your horde marching along the download bar.\nEvery menu has toys to play with.\nNew opening with video, narration and sounds of war.\nCastles: take towers and rule the map in 20 minutes.",
-"es": "El juego ahora se actualiza por dentro, con tu banda marchando en la barra de descarga.\nTodos los menús tienen objetos para tocar.\nNueva apertura con video, narración y sonido de guerra.\nCastillos: toma torres y domina el mapa en 20 minutos.",
-"ja": "ゲーム内で更新できるようになりました。ダウンロードバーを骸骨の群れが行進します。\nすべてのメニューに触って遊べる物が増えました。\n映像とナレーションと戦の音がついた新しいオープニング。\n城モード：塔を奪い、20分で地図を制圧しよう。"}}
+{
+ "versao": "0.20",
+ "novidades": {
+  "pt": "Menu novo com vídeo, placas e tentáculos vivos.\nFúria: entre os níveis 8 e 10 todos vêm para cima. Pegue as relíquias!\nCooperativo: quebre a catatumba para trazer o amigo de volta.\nToque no (i) da carta para conhecer o personagem. Inimigos travados corrigidos.",
+  "en": "New menu with video, wooden signs and living tentacles.\nFury: between levels 8 and 10 everyone comes for you. Grab the relics!\nCo-op: break the tomb to bring your friend back.\nTap the (i) on a card to meet the character. Stuck enemies fixed.",
+  "es": "Menú nuevo con video, letreros y tentáculos vivos.\nFuria: entre los niveles 8 y 10 todos vienen por ti. ¡Toma las reliquias!\nCooperativo: rompe la tumba para traer de vuelta a tu amigo.\nToca la (i) de la carta para conocer al personaje. Enemigos trabados corregidos.",
+  "ja": "映像と木の看板と動く触手の新しいメニュー。\n激怒：レベル8〜10で全員が襲ってくる。遺物を取ろう！\n協力：墓を壊して仲間を復活させよう。\nカードの(i)でキャラクターの説明が見られる。固まる敵を修正。"
+ }
+}
