@@ -1,19 +1,19 @@
 {
- "versao": "0.20",
+ "versao": "0.21",
  "novidades": {
-  "pt": "Menu novo com vídeo, placas e tentáculos vivos.\nFúria: entre os níveis 8 e 10 todos vêm para cima. Pegue as relíquias!\nCooperativo: quebre a catatumba para trazer o amigo de volta.\nToque no (i) da carta para conhecer o personagem. Inimigos travados corrigidos.",
-  "en": "New menu with video, wooden signs and living tentacles.\nFury: between levels 8 and 10 everyone comes for you. Grab the relics!\nCo-op: break the tomb to bring your friend back.\nTap the (i) on a card to meet the character. Stuck enemies fixed.",
-  "es": "Menú nuevo con video, letreros y tentáculos vivos.\nFuria: entre los niveles 8 y 10 todos vienen por ti. ¡Toma las reliquias!\nCooperativo: rompe la tumba para traer de vuelta a tu amigo.\nToca la (i) de la carta para conocer al personaje. Enemigos trabados corregidos.",
-  "ja": "映像と木の看板と動く触手の新しいメニュー。\n激怒：レベル8〜10で全員が襲ってくる。遺物を取ろう！\n協力：墓を壊して仲間を復活させよう。\nカードの(i)でキャラクターの説明が見られる。固まる敵を修正。"
+  "pt": "Poderes nas cartas: bola de fogo, círculo de gelo, véu e mais três.\nTelas novas: Bando, sala de espera e menu de construir.\nSeu bando agora é quase preto, e o olhar muda com a formação.\nCastelos mais fáceis para bando pequeno, resolução no PC e vários erros corrigidos.",
+  "en": "Powers on the cards: fireball, ice circle, veil and three more.\nNew screens: Horde, waiting room and build menu.\nYour horde is now almost black, and its eyes change with the formation.\nCastles are easier for small hordes, PC resolution option and many bugs fixed.",
+  "es": "Poderes en las cartas: bola de fuego, círculo de hielo, velo y tres más.\nPantallas nuevas: Horda, sala de espera y menú de construir.\nTu horda ahora es casi negra, y la mirada cambia con la formación.\nCastillos más fáciles para hordas pequeñas, resolución en PC y varios errores corregidos.",
+  "ja": "カードに新しい力：火の玉、氷の輪、ベールなど全6種。\n新画面：軍団、待合室、建設メニュー。\n軍団はほぼ黒に。陣形で目つきが変わる。\n小さな軍団でも城攻めが楽に。PCの解像度設定、多数の不具合修正。"
  },
  "windows": {
-  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.20/MarchOfBones-Windows.zip",
-  "sha256": "8689ad16c91499f5b2c22f6ae28c2b061231cebf8eaa6295707eb9497ec7a033",
-  "tamanho": 79387069
+  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.21/MarchOfBones-Windows.zip",
+  "sha256": "c5ce51cd0352f981b68cbfb6938c2850c1544861c94b12d493c2dab888ba7776",
+  "tamanho": 82409790
  },
  "android": {
-  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.20/MarchOfBones-Android.apk",
-  "sha256": "b19f181b11416e344385accd96f4a1066da0d945e8ddd3fa9b11654dbb1ea4b7",
-  "tamanho": 65923279
+  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.21/MarchOfBones-Android.apk",
+  "sha256": "ba537d3e30a8436060937cf3abf7ce177d7eb020da2ad392bc36da6572b8fc87",
+  "tamanho": 68951365
  }
 }
