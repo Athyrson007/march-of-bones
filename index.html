@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>March of Bones: levante o seu bando de esqueletos</title>
+<meta name="description" content="Guie um bando de esqueletos: quem você derrota levanta e luta do seu lado. 27 monstros, castelos e até 4 jogadores. Grátis para Windows e Android.">
+<meta property="og:title" content="March of Bones">
+<meta property="og:description" content="Quem você derrota levanta do seu lado. Grátis para Windows e Android.">
+<meta property="og:image" content="https://athyrson007.github.io/march-of-bones/img/og.jpg">
+<meta property="og:url" content="https://athyrson007.github.io/march-of-bones/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b070d">
+<link rel="icon" href="img/icone-192.png">
+<link rel="apple-touch-icon" href="img/icone-192.png">
+<link rel="preload" as="image" href="img/marcha.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Skranji:wght@400;700&family=Open+Sans:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#baixar">Ir para o download</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="rasgo" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035 .05" numOctaves="3" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="13" xChannelSelector="R" yChannelSelector="G"/></filter>
+  <filter id="lasca" x="-8%" y="-15%" width="116%" height="130%"><feTurbulence type="fractalNoise" baseFrequency=".012 .11" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="15" xChannelSelector="R" yChannelSelector="G"/></filter>
+</svg>
+
+<nav class="topo" aria-label="Principal">
+  <a href="#jogar">Experimente</a><a href="#monstros">Monstros</a><a href="#mapa">Mapa</a><a href="#castelos">Castelos</a><a class="verde" href="#baixar">Baixar</a>
+  <button id="som" type="button" aria-pressed="false"><span>Som <i>desligado</i></span></button>
+</nav>
+
+<header class="capa" id="capa">
+  <video id="marcha" src="img/marcha.mp4" poster="img/marcha.webp" muted loop playsinline preload="auto" aria-hidden="true"></video>
+  <h1 class="letreiro" aria-label="March of Bones">
+    <img src="img/letreiro-1.webp" width="800" height="747" alt=""><img src="img/letreiro-2.webp" width="800" height="747" alt=""><img src="img/letreiro-3.webp" width="800" height="747" alt="">
+  </h1>
+  <div class="frente">
+    <p class="lema">Quem você derrota levanta do seu lado.</p>
+    <div class="botoes"><a class="tinta" href="#baixar">Baixar grátis</a><button class="tabua" id="ouvir" type="button">Ver a abertura com som</button></div>
+    <p class="miudo">Windows e Android. Sem conta e sem propaganda.</p>
+  </div>
+  <button class="peca alto" data-p="lanterna" style="--x:5%;--h:150px" aria-label="Lanterna"></button>
+  <button class="peca alto" data-p="sino" style="--x:88%;--h:140px" aria-label="Sino"></button>
+</header>
+
+<main>
+<section class="campo" id="jogar">
+  <div class="faixa">
+    <h2>Levante o seu bando</h2>
+    <p class="intro">Leve o bando com o mouse ou o dedo. Pegue os azuis pela beirada: quem cai pode levantar cinza, do seu lado.</p>
+  </div>
+  <div class="arena">
+    <canvas id="batalha" aria-label="Minijogo: guie o bando de esqueletos cinza contra os azuis"></canvas>
+    <div class="placar" aria-live="off"><b id="n-bando">6</b><span>no bando</span><b id="n-queda">0</b><span>derrotados</span></div>
+    <div class="convite" id="convite"><p id="fala">Seis esqueletos. Um campo cheio de azuis.</p><button class="tinta" id="comecar" type="button">Jogar aqui</button></div>
+    <button class="tabua sair" id="sair" type="button" hidden>Parar</button>
+  </div>
+  <p class="faixa miudo centro">É só um gostinho. No jogo há cartas, formações, buracos, moitas, bandos rivais e um chefão.</p>
+</section>
+
+<section class="noite" id="monstros">
+  <div class="faixa">
+    <h2>Monstruário <small id="achados">0 / 27</small></h2>
+    <p class="intro">Todos podem entrar no seu bando. Toque numa sombra para descobrir quem é.</p>
+    <div class="livro">
+      <div class="folha ficha" id="ficha" aria-live="polite"></div>
+      <div class="folha grade" id="grade"></div>
+    </div>
+    <p class="centro"><button class="tabua" id="todos" type="button">Descobrir todos</button></p>
+  </div>
+  <button class="peca chao some" data-p="caldeirao" style="--x:3%;--h:130px" aria-label="Caldeirão"></button>
+  <button class="peca chao some" data-p="pote" style="--x:90%;--h:140px" aria-label="Pote com uma criatura"></button>
+</section>
+
+<section class="regioes" id="mapa">
+  <div class="palco" id="palco"><img id="foto" src="img/regiao-1.webp" width="1440" height="810" alt="">
+    <div class="moradores" id="moradores"></div>
+  </div>
+  <div class="placas" id="placas" role="tablist" aria-label="Regiões"></div>
+  <div class="faixa texto-regiao"><h2 id="nome-regiao">Cemitério</h2><p class="intro" id="texto-regiao"></p></div>
+</section>
+
+<section class="noite" id="castelos">
+  <div class="faixa dupla">
+    <div>
+      <h2>Domine o mapa</h2>
+      <p class="intro">No modo Castelos, cada torre manda numa região. Tome a torre e o chão vira seu. O vermelho também está tomando as dele.</p>
+      <p>Construa canhões, bestas, torres, óleo e até um fosso com jacarés. Arrombe o portão do outro e derrube a bandeira. Passaram 20 minutos? Vence quem domina mais.</p>
+      <p><button class="tinta" id="disputar" type="button">Disputar 20 segundos</button></p>
+    </div>
+    <div class="folha mesa">
+      <div class="barra" id="barra"><i></i><b id="tempo">0:20</b><i></i></div>
+      <svg id="terras" viewBox="0 0 600 600" role="group" aria-label="Mapa com 11 torres para tomar"></svg>
+      <p id="aviso-mapa">Toque numa torre vizinha das suas para tomar.</p>
+    </div>
+  </div>
+  <div class="faixa telas">
+    <figure><img src="img/tela-torre-rival.webp" width="1600" height="900" loading="lazy" alt="O bando cinza ataca uma torre com a bandeira vermelha"><figcaption>Sitiando uma torre</figcaption></figure>
+    <figure><img src="img/tela-mapa.webp" width="1600" height="900" loading="lazy" alt="O mapa do modo Castelos dividido em regiões verdes, vermelhas e livres"><figcaption>As regiões do mapa</figcaption></figure>
+    <figure><img src="img/tela-bando.webp" width="1600" height="900" loading="lazy" alt="A tela Bando, onde se escolhe com quem começar"><figcaption>Monte o time inicial</figcaption></figure>
+  </div>
+  <button class="peca chao some" data-p="canhao" style="--x:4%;--h:96px" aria-label="Canhão"></button>
+  <button class="peca chao some" data-p="boneco" style="--x:88%;--h:170px" aria-label="Boneco de treino"></button>
+</section>
+
+<section class="modos">
+  <div class="faixa">
+    <h2>Sozinho ou em bando</h2>
+    <ul class="panos">
+      <li><img src="img/m-soldier.webp" width="265" height="320" loading="lazy" alt=""><h3>Offline</h3><p>Seu bando contra o mapa inteiro, sem internet.</p></li>
+      <li><img src="img/m-bugler.webp" width="353" height="320" loading="lazy" alt=""><h3>Castelo com bots</h3><p>Construa o seu e arrombe o de até 3 robôs.</p></li>
+      <li><img src="img/m-knight.webp" width="231" height="320" loading="lazy" alt=""><h3>Online</h3><p>De 2 a 4 pessoas no mesmo Wi-Fi. No PC, também com amigos da Steam.</p></li>
+    </ul>
+    <p class="teclas"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> anda. Solte para juntar e lutar. <kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> escolhe a carta. No celular, é só arrastar o dedo.</p>
+  </div>
+</section>
+
+<section class="baixar" id="baixar">
+  <div class="faixa">
+    <h2>Abra o portão</h2>
+    <p class="intro">Versão <b data-v="versao">0.19</b>, grátis. Depois de instalado, o jogo se atualiza por dentro.</p>
+    <div class="portoes">
+      <article>
+        <a class="portao" data-pacote="windows" href="https://github.com/Athyrson007/march-of-bones/releases/latest/download/MarchOfBones-Windows.zip" aria-label="Baixar para Windows"><img src="img/castelo-portao.webp" width="295" height="255" alt=""><img src="img/castelo-portao-aberto.webp" width="295" height="255" alt=""></a>
+        <a class="tinta" data-pacote="windows" href="https://github.com/Athyrson007/march-of-bones/releases/latest/download/MarchOfBones-Windows.zip">Baixar para Windows</a>
+        <p class="miudo">Windows 10 ou 11, 64 bits. <span data-v="windows"></span></p>
+        <ol><li>Extraia o zip inteiro numa pasta.</li><li>Abra <b>March of Bones.exe</b>. Deixe os três arquivos juntos.</li><li>O Windows pode avisar que não conhece o programa, porque ele não tem assinatura paga. Confira se baixou desta página antes de continuar.</li></ol>
+      </article>
+      <article>
+        <a class="portao" data-pacote="android" href="https://github.com/Athyrson007/march-of-bones/releases/latest/download/MarchOfBones-Android.apk" aria-label="Baixar para Android"><img src="img/castelo-portao.webp" width="295" height="255" alt=""><img src="img/castelo-portao-aberto.webp" width="295" height="255" alt=""></a>
+        <a class="tinta" data-pacote="android" href="https://github.com/Athyrson007/march-of-bones/releases/latest/download/MarchOfBones-Android.apk">Baixar para Android</a>
+        <p class="miudo">Android 7 ou mais novo, 64 bits. <span data-v="android"></span></p>
+        <ol><li>Baixe o APK pelo celular.</li><li>Abra o arquivo e permita a instalação quando o Android pedir.</li><li>Para jogar junto, PC e celular precisam da mesma versão.</li></ol>
+      </article>
+    </div>
+    <div class="folha novidades"><h3>Novidades da <span data-v="versao">0.19</span></h3><p data-v="novidades"></p></div>
+  </div>
+  <button class="peca chao some" data-p="bau" style="--x:4%;--h:120px" aria-label="Baú"></button>
+  <button class="peca chao some" data-p="tentaculo" style="--x:88%;--h:190px" aria-label="Tentáculo"></button>
+</section>
+</main>
+
+<footer>
+  <div class="cova"><button class="peca" data-p="lapide" style="--h:130px" aria-label="Lápide"></button><button class="peca" data-p="corvo" style="--h:74px" aria-label="Corvo"></button></div>
+  <p><b>Athervion Studios</b></p>
+  <p class="miudo"><a href="privacidade.html">Privacidade</a> <a href="https://github.com/Athyrson007/march-of-bones/releases">Versões anteriores</a> <a href="https://github.com/Athyrson007/march-of-bones/issues">Contar um problema</a></p>
+</footer>
+<canvas id="lascas" aria-hidden="true"></canvas>
+<script src="site.js" defer></script>
+</body>
+</html>
