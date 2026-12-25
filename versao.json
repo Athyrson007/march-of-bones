@@ -8,8 +8,8 @@
  },
  "windows": {
   "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.21/MarchOfBones-Windows.zip",
-  "sha256": "c5ce51cd0352f981b68cbfb6938c2850c1544861c94b12d493c2dab888ba7776",
-  "tamanho": 82409790
+  "sha256": "6d9e96309935e72de7dc411757ac50c6012a0eb5fe7cded941c43e2fa057891b",
+  "tamanho": 82410291
  },
  "android": {
   "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.21/MarchOfBones-Android.apk",
