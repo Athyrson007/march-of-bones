@@ -137,6 +137,33 @@ cv.addEventListener('pointermove', follow); cv.addEventListener('pointerdown', f
 new IntersectionObserver(([x]) => { const was = seen; seen = x.isIntersecting; if (seen && !was) { let last = performance.now(); requestAnimationFrame(function f(now) { if (!seen) return; const dt = Math.min(.04, (now - last) / 1000); last = now; if (sheet) { if (!calm || play) step(dt); paint(); } requestAnimationFrame(f); }); } }).observe(arena);
 let wide = 0; addEventListener('resize', () => { if (innerWidth === wide) return; wide = innerWidth; size(); if (!play) reset(); });
 
+/* ---------- campanha: três batidas derrubam o guardião e a ponta dele acende na coroa ---------- */
+const BOSSES = [['O Espantalho', 'Vila', 'Aqui plantava um homem que tinha medo do escuro.', 'Bater em palha não adianta: ela só respeita fogo.'], ['O Verme das Dunas', 'Deserto', 'Ele não enxerga. Escuta os seus pés na areia.', 'Quem corre é engolido. Quem para some do ouvido dele.'], ['A Hidra do Brejo', 'Pântano', 'Três irmãs, um corpo só. Se uma cai, as outras a chamam de volta.', 'As três cabeças precisam estar no chão ao mesmo tempo.'], ['O Coveiro Eterno', 'Cemitério', 'Ele já morreu muitas vezes, e sempre se levanta.', 'Quando os ossos caírem, pare em cima da caveira até ela rachar.'], ['O Velho da Montanha', 'Montanha', 'O gelo do peito dele não sente espada nem flecha.', 'Sente barril, bomba e punho de pedra.'], ['O Rei Sem Rosto', 'Castelo', 'O escudo dele nunca falhou pela frente.', 'Dê a volta e bata nas costas.'], ['O Que Dorme', 'Campo', 'Ninguém vivo leu esta pedra até o fim.', 'O resto, só no jogo.']];
+const FROST = ['#cdf3ff', '#7fd4ff', '#fff'], CROWN = ['#ffd21f', '#ff8a1f', '#8dd81f', '#8f7bff', '#5fe3ff', '#ff4a2f'];
+let boss = 0, blows = 0; const beaten = new Set();
+$('#coroa').innerHTML = CROWN.map((_, i) => `<img src="img/coroa.webp" alt="" style="--i:${i}">`).join('');
+$('#fila').innerHTML = BOSSES.map((b, i) => `<button type="button" data-i="${i}" aria-label="${i === 6 ? 'Trancado' : b[0]}"><img src="img/chefe-${i}-0.webp" width="110" height="110" loading="lazy" alt=""><b>${b[1]}</b></button>`).join('');
+function face(i, quiet) {
+  boss = i; blows = 0; const b = BOSSES[i], art = $('#chefe'); art.src = `img/chefe-${i}-0.webp`; art.alt = b[0]; art.className = beaten.has(i) ? 'caido' : ''; $('#quem').textContent = b[0]; $('#conta').textContent = b[2]; $('#dica').textContent = b[3];
+  $$('#fila button').forEach((x, k) => x.setAttribute('aria-current', k === i)); if (!quiet) { replay(art, 'pula'); sfx('press'); if (innerWidth <= 860) $('#guarda').scrollIntoView({ block: 'center' }); }
+}
+$('#fila').onclick = e => { const b = e.target.closest('button'); if (!b) return; const i = +b.dataset.i; if (i === 6 && beaten.size < 6) { replay(b, 'balanca'); sfx('tick'); $('#porta').textContent = `Ainda faltam ${6 - beaten.size} ${beaten.size === 5 ? 'ponta' : 'pontas'}.`; return; } face(i); };
+$('#alvo').onclick = () => {
+  const art = $('#chefe'), r = art.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2;
+  if (boss === 6) { replay(art, 'coice'); burst(x, y, 20, ['#8dff3f', '#2f6b4a', '#1d1420']); sfx('boom'); return; }
+  if (beaten.has(boss)) { replay(art, 'balanca'); sfx('hover'); return; }
+  if (++blows < 3) { replay(art, 'coice'); burst(x, y, 12, boss === 4 ? FROST : [...WOODS, CROWN[boss]]); sfx('hit'); return; }
+  beaten.add(boss); art.classList.add('caido'); burst(x, y, 40, [...BONE, CROWN[boss]], 420, 7); sfx('slam'); setTimeout(() => sfx('magic'), 260);
+  $(`#fila [data-i="${boss}"]`).classList.add('vencido'); const slice = $$('#coroa img')[boss]; slice.classList.add('acesa'); const n = beaten.size; $('#pontas').textContent = `${n} / 6`; $('#coroa').setAttribute('aria-label', `Coroa com ${n} de 6 pontas`);
+  $('#porta').textContent = n < 6 ? 'Uma ponta acendeu na coroa.' : 'A coroa está inteira. Alguma coisa se mexeu no lago.'; if (n === 6) { const last = $('#fila [data-i="6"]'); last.classList.add('aberto'); last.setAttribute('aria-label', BOSSES[6][0]); setTimeout(() => sfx('sino'), 700); }
+};
+face(0, true);
+
+/* ---------- poderes ---------- */
+const POWERS = [['fogo', 'Bola de fogo', 'cai do céu e queima quem estiver no círculo', '#ff8a1f', 'boom'], ['gelo', 'Círculo de gelo', 'deixa os inimigos quase parados', '#7fd4ff', 'magic'], ['raio', 'Raio dos mortos', 'pula de inimigo em inimigo', '#8dff3f', 'shot'], ['redemoinho', 'Redemoinho', 'puxa os inimigos para o meio', '#b9c7d8', 'magic'], ['corvos', 'Bando de corvos', 'giram em volta do bando e bicam quem chega perto', '#5b4a78', 'hover'], ['muro', 'Muro de ossos', 'ninguém passa e flecha não atravessa', '#f4e6c6', 'slam'], ['grito', 'Grito do além', 'todos em volta fogem de medo', '#c08bff', 'magic'], ['veu', 'Véu da noite', 'seu bando some e passa sem ninguém ver', '#7a2f7e', 'hover'], ['pressa', 'Pés de vento', 'seu bando corre muito mais', '#37d6c0', 'press'], ['escudo', 'Escudo de ossos', 'seu bando aguenta bem mais', '#e8dab8', 'hit'], ['cova', 'Chamado da cova', 'soldados saem do chão ao seu lado', '#8dff3f', 'rise']];
+$('#poderes').innerHTML = POWERS.map((p, i) => `<button type="button" data-i="${i}" aria-label="${p[1]}"><img src="img/poder-${p[0]}.webp" height="130" width="130" loading="lazy" alt=""></button>`).join('');
+$('#poderes').onclick = e => { const b = e.target.closest('button'); if (!b) return; const p = POWERS[b.dataset.i], r = b.getBoundingClientRect(); replay(b, 'pula'); burst(r.x + r.width / 2, r.y + r.height / 2, 26, [p[3], '#fff', p[3]], 380, 6); sfx(p[4]); $('#diz-poder').innerHTML = `<b>${p[1]}:</b> ${p[2]}.`; };
+
 /* ---------- monstruário ---------- */
 const found = new Set(), by = {};
 function reveal(id) { found.add(id); const b = $(`.bicho[data-id=${id}]`); b.classList.add('achado'); b.setAttribute('aria-label', by[id].nome); $('#achados').textContent = `${found.size} / ${beasts.length}`; }
