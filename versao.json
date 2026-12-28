@@ -1,19 +1,19 @@
 {
- "versao": "0.23",
+ "versao": "0.24",
  "novidades": {
-  "pt": "Jogue pela internet, de qualquer lugar e sem conta: crie uma sala ou entre na de alguém. Campanha em dupla também.\nRanking do mundo no Sem fim, agora sem limite de tamanho do bando.\nEscolha seu nome e as cores do seu bando. 24 conquistas, prêmios por chefe e presente do dia.\nAbertura nova, menus novos e tema novo. Para jogar junto, todos precisam desta versão.",
-  "en": "Play over the internet, from anywhere, no account needed: create a room or join one. Campaign for two as well.\nWorld ranking in Endless, now with no horde size limit.\nChoose your name and your horde's colours. 24 achievements, boss prizes and a daily gift.\nNew opening, new menus and a new theme. To play together, everyone needs this version.",
-  "es": "Juega por internet, desde cualquier lugar y sin cuenta: crea una sala o entra en una. Campaña en pareja también.\nRanking mundial en Sin fin, ahora sin límite de tamaño de la horda.\nElige tu nombre y los colores de tu horda. 24 logros, premios por jefe y regalo del día.\nApertura nueva, menús nuevos y tema nuevo. Para jugar juntos, todos necesitan esta versión.",
-  "ja": "インターネットでどこからでも、アカウントなしで遊べます。部屋を作るか、参加するだけ。二人用キャンペーンも。\nエンドレスに世界ランキング。軍団の数の上限もなくなりました。\n名前と軍団の色を選べます。実績24個、ボスのごほうび、毎日の贈り物も。\n新しいオープニング、メニュー、テーマ曲。一緒に遊ぶには全員この版が必要です。"
+  "pt": "Mundo novo, quatro vezes maior, na campanha e no Sem fim: rios, pontes, emboscadas nas moitas e nas cavernas, jacarés e piranhas.\nCastelos com guarda forte e um baú no meio: vale um nível extra com cartas boas.\nBando do seu jeito no Sem fim e no Multiplayer: time livre, seis Marcas, o Ritual e formações que mudam a luta.\nPartida rápida e código de cinco letras pela internet. Para jogar junto, todos precisam desta versão.",
+  "en": "A new world, four times bigger, in the campaign and Endless: rivers, bridges, ambushes from bushes and caves, crocodiles and piranhas.\nCastles with strong guards and a chest in the middle: an extra level with good cards.\nBuild your horde your way in Endless and Multiplayer: free team, six Marks, the Ritual and formations that change the fight.\nQuick match and five-letter codes over the internet. To play together, everyone needs this version.",
+  "es": "Un mundo nuevo, cuatro veces más grande, en la campaña y en Sin fin: ríos, puentes, emboscadas en arbustos y cuevas, cocodrilos y pirañas.\nCastillos con guardia fuerte y un cofre en el centro: un nivel extra con buenas cartas.\nTu horda a tu manera en Sin fin y Multijugador: equipo libre, seis Marcas, el Ritual y formaciones que cambian la lucha.\nPartida rápida y código de cinco letras por internet. Para jugar juntos, todos necesitan esta versión.",
+  "ja": "キャンペーンとエンドレスに四倍広い新世界。川と橋、茂みや洞窟からの待ち伏せ、ワニとピラニアも。\n強い守備隊のいる城の中央に宝箱。良いカードつきでレベルが一つ上がります。\nエンドレスとマルチプレイで軍団を自由に編成。六つの刻印、儀式、戦いを変える陣形。\nインターネットのクイックマッチと五文字のコード。一緒に遊ぶには全員この版が必要です。"
  },
  "windows": {
-  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.23/MarchOfBones-Windows.zip",
-  "sha256": "d6c688def78a81eb75bb51d523ae9431f8b335ceb8a286ca94e69849821f78e2",
-  "tamanho": 117592410
+  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.24/MarchOfBones-Windows.zip",
+  "sha256": "ba51b05a615155bc88b97fd948401395a5d5460be5d0a5d9bc1439de7f281187",
+  "tamanho": 122167219
  },
  "android": {
-  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.23/MarchOfBones-Android.apk",
-  "sha256": "6c1ae2261aba6a2aa2be2b5f752b3f139ad795ac81d56792a98c8d6439700e0e",
-  "tamanho": 106049571
+  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.24/MarchOfBones-Android.apk",
+  "sha256": "71aaf8df81291d6fab1613e4b6cc4cd76368d4ac72455dd58ddcb1219368d7a3",
+  "tamanho": 110628663
  }
 }
