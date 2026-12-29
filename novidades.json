@@ -1,9 +1,9 @@
 {
- "versao": "0.27",
+ "versao": "0.28",
  "novidades": {
-  "pt": "Subir de nível pede bem menos experiência, e o meio da partida não trava mais\nMais níveis, mais cartas para escolher, em todos os modos\nA fúria agora começa entre os níveis 10 e 15",
-  "en": "Leveling up needs far less experience, so the middle of a run no longer stalls\nMore levels and more cards to pick, in every mode\nThe fury now begins between levels 10 and 15",
-  "es": "Subir de nivel pide mucha menos experiencia, y la mitad de la partida ya no se estanca\nMás niveles y más cartas para elegir, en todos los modos\nLa furia ahora empieza entre los niveles 10 y 15",
-  "ja": "レベルアップに必要な経験値が大幅に減り、中盤でも成長が止まらない\n全モードでレベルもカードも増える\n「激怒」はレベル10から15の間に始まる"
+  "pt": "Cada chefe vencido dá um poder só dele, para usar em todos os modos\nFoto de perfil com moldura, nível e nome, que os outros também veem\nMenu em 4K, história nova no livro e Sem fim aberto desde o começo\nO progresso não se perde mais ao fechar o jogo, e a campanha começa com 5 soldados",
+  "en": "Every boss you beat gives you its own power, usable in every mode\nProfile picture with frame, level and name, visible to other players\n4K menu, a new story in the book, and Endless open from the start\nClosing the game no longer loses progress, and the campaign starts with 5 soldiers",
+  "es": "Cada jefe vencido te da su propio poder, para usar en todos los modos\nFoto de perfil con marco, nivel y nombre, que los demás también ven\nMenú en 4K, historia nueva en el libro y Sin fin abierto desde el principio\nCerrar el juego ya no pierde el progreso, y la campaña empieza con 5 soldados",
+  "ja": "ボスを倒すとその固有の力が手に入り、全モードで使える\nプロフィール画像に枠・レベル・名前が付き、他のプレイヤーにも見える\nメニューが4Kに、本の物語も一新、エンドレスは最初から遊べる\nゲームを閉じても進行が消えず、キャンペーンは兵士5体で始まる"
  }
 }
