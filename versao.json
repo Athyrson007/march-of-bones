@@ -1,19 +1,19 @@
 {
- "versao": "0.26",
+ "versao": "0.27",
  "novidades": {
-  "pt": "Bando mais simples: escolha uma estratégia, e quem você vence levanta como gente do seu time\nClique num lugar para juntar o bando ali, e quebre as paredes dos castelos vencidos\nChefes surpresa, objetivo claro, barris melhores e música própria nas terras da campanha\nCorrige o \"Pela internet\", que sumia em alguns PCs. Para jogar junto, todos precisam desta versão.",
-  "en": "A simpler horde: pick a strategy, and those you defeat rise as part of your team\nClick a spot to gather the horde there, and break the walls of beaten castles\nSurprise bosses, clear goals, better barrels and new music across the campaign lands\nFixes the online option missing on some PCs. To play together, everyone needs this version.",
-  "es": "Horda más simple: elige una estrategia, y quien derrotas se levanta como parte de tu equipo\nHaz clic en un lugar para juntar a la horda ahí, y rompe los muros de los castillos vencidos\nJefes sorpresa, objetivo claro, mejores barriles y música nueva en las tierras de la campaña\nCorrige la opción por internet, que no aparecía en algunos PC. Para jugar juntos, todos necesitan esta versión.",
-  "ja": "軍団がもっと簡単に。作戦を選べば、倒した敵がチームの仲間として起き上がる\nクリックした場所に軍団が集合。攻略した城の壁も壊せる\n正体不明のボス、わかりやすい目標、強化された樽、各地の新しい音楽\n一部のPCでオンラインの項目が出ない問題を修正。一緒に遊ぶには全員この版が必要です。"
+  "pt": "Subir de nível pede bem menos experiência, e o meio da partida não trava mais\nMais níveis, mais cartas para escolher, em todos os modos\nA fúria agora começa entre os níveis 10 e 15",
+  "en": "Leveling up needs far less experience, so the middle of a run no longer stalls\nMore levels and more cards to pick, in every mode\nThe fury now begins between levels 10 and 15",
+  "es": "Subir de nivel pide mucha menos experiencia, y la mitad de la partida ya no se estanca\nMás niveles y más cartas para elegir, en todos los modos\nLa furia ahora empieza entre los niveles 10 y 15",
+  "ja": "レベルアップに必要な経験値が大幅に減り、中盤でも成長が止まらない\n全モードでレベルもカードも増える\n「激怒」はレベル10から15の間に始まる"
  },
  "windows": {
-  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.26/MarchOfBones-Windows.zip",
-  "sha256": "c171730c6152f961fa651a87335ab0245b99ee0a417a7ef27a4de8a35ec773f5",
-  "tamanho": 128953252
+  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.27/MarchOfBones-Windows.zip",
+  "sha256": "179006c36b544464f8bdbbc0224515d8a2f292ddba1ddbbce1477de597650987",
+  "tamanho": 128953102
  },
  "android": {
-  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.26/MarchOfBones-Android.apk",
-  "sha256": "2089090ea035b74e9a91b4a1e88e55b2778b5a5baaaab01ebd675ed7c5df4ad8",
-  "tamanho": 117095375
+  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.27/MarchOfBones-Android.apk",
+  "sha256": "c2af43d67eb420fcb082dd940c8dafa58e83567a0bc7e735280e37be510cd640",
+  "tamanho": 117095175
  }
 }
