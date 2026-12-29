@@ -1,19 +1,19 @@
 {
- "versao": "0.25",
+ "versao": "0.26",
  "novidades": {
-  "pt": "Os sete chefes têm golpes e poses novos, e o Verme foi refeito\nNa última barra, O Que Dorme vira um gigante e chama suas crias\nCastelos fechados: derrube uma torre para entrar e pegar o baú\nMapa de papel com os lugares desenhados e começo mais difícil. Para jogar junto, todos precisam desta versão.",
-  "en": "All seven bosses have new attacks and poses, and the Worm was remade\nOn its last bar, the Sleeper turns into a giant and calls its spawn\nSealed castles: bring down a tower to get in and reach the chest\nA paper map with places drawn on it, and a tougher start. To play together, everyone needs this version.",
-  "es": "Los siete jefes tienen golpes y poses nuevos, y el Gusano se rehízo\nEn su última barra, El Que Duerme se vuelve gigante y llama a sus crías\nCastillos cerrados: derriba una torre para entrar y llegar al cofre\nMapa de papel con los lugares dibujados y un comienzo más difícil. Para jugar juntos, todos necesitan esta versión.",
-  "ja": "7体のボスに新しい技とポーズを追加、砂虫は戦いを一新\n最後のゲージで「眠るもの」が巨大化し、眷属を呼び出す\n城は閉ざされた。塔を崩して侵入し、宝箱を目指そう\n場所が描かれた紙の地図、そして序盤はより手ごわく。一緒に遊ぶには全員この版が必要です。"
+  "pt": "Bando mais simples: escolha uma estratégia, e quem você vence levanta como gente do seu time\nClique num lugar para juntar o bando ali, e quebre as paredes dos castelos vencidos\nChefes surpresa, objetivo claro, barris melhores e música própria nas terras da campanha\nCorrige o \"Pela internet\", que sumia em alguns PCs. Para jogar junto, todos precisam desta versão.",
+  "en": "A simpler horde: pick a strategy, and those you defeat rise as part of your team\nClick a spot to gather the horde there, and break the walls of beaten castles\nSurprise bosses, clear goals, better barrels and new music across the campaign lands\nFixes the online option missing on some PCs. To play together, everyone needs this version.",
+  "es": "Horda más simple: elige una estrategia, y quien derrotas se levanta como parte de tu equipo\nHaz clic en un lugar para juntar a la horda ahí, y rompe los muros de los castillos vencidos\nJefes sorpresa, objetivo claro, mejores barriles y música nueva en las tierras de la campaña\nCorrige la opción por internet, que no aparecía en algunos PC. Para jugar juntos, todos necesitan esta versión.",
+  "ja": "軍団がもっと簡単に。作戦を選べば、倒した敵がチームの仲間として起き上がる\nクリックした場所に軍団が集合。攻略した城の壁も壊せる\n正体不明のボス、わかりやすい目標、強化された樽、各地の新しい音楽\n一部のPCでオンラインの項目が出ない問題を修正。一緒に遊ぶには全員この版が必要です。"
  },
  "windows": {
-  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.25/MarchOfBones-Windows.zip",
-  "sha256": "4addecf8821ed7b79182572da3dff78bb78f27191712415123302a70dc6ca605",
-  "tamanho": 127952439
+  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.26/MarchOfBones-Windows.zip",
+  "sha256": "c171730c6152f961fa651a87335ab0245b99ee0a417a7ef27a4de8a35ec773f5",
+  "tamanho": 128953252
  },
  "android": {
-  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.25/MarchOfBones-Android.apk",
-  "sha256": "b52412a837a1f764e3b42e1eb764fd74d9cc36d920bf3c2285dd9e06f9da57d4",
-  "tamanho": 116409711
+  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.26/MarchOfBones-Android.apk",
+  "sha256": "2089090ea035b74e9a91b4a1e88e55b2778b5a5baaaab01ebd675ed7c5df4ad8",
+  "tamanho": 117095375
  }
 }
