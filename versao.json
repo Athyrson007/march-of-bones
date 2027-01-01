@@ -1,19 +1,19 @@
 {
- "versao": "0.28",
+ "versao": "0.29",
  "novidades": {
-  "pt": "Cada chefe vencido dá um poder só dele, para usar em todos os modos\nFoto de perfil com moldura, nível e nome, que os outros também veem\nMenu em 4K, história nova no livro e Sem fim aberto desde o começo\nO progresso não se perde mais ao fechar o jogo, e a campanha começa com 5 soldados",
-  "en": "Every boss you beat gives you its own power, usable in every mode\nProfile picture with frame, level and name, visible to other players\n4K menu, a new story in the book, and Endless open from the start\nClosing the game no longer loses progress, and the campaign starts with 5 soldiers",
-  "es": "Cada jefe vencido te da su propio poder, para usar en todos los modos\nFoto de perfil con marco, nivel y nombre, que los demás también ven\nMenú en 4K, historia nueva en el libro y Sin fin abierto desde el principio\nCerrar el juego ya no pierde el progreso, y la campaña empieza con 5 soldados",
-  "ja": "ボスを倒すとその固有の力が手に入り、全モードで使える\nプロフィール画像に枠・レベル・名前が付き、他のプレイヤーにも見える\nメニューが4Kに、本の物語も一新、エンドレスは最初から遊べる\nゲームを閉じても進行が消えず、キャンペーンは兵士5体で始まる"
+  "pt": "Último chefe refeito: cada barra de vida é uma luta diferente\nChefe vencido derruba o muro inteiro da terra seguinte\nDepois do último chefe, a campanha solo continua com o mapa todo aberto\nCorrigido: o menu de trás não responde mais ao clique",
+  "en": "Final boss reworked: each health bar is a different fight\nBeating a boss brings down the whole wall to the next land\nAfter the final boss, the solo campaign goes on with the whole map open\nFixed: the menu behind no longer reacts to clicks",
+  "es": "Jefe final rehecho: cada barra de vida es una pelea distinta\nVencer a un jefe derriba todo el muro de la tierra siguiente\nTras el jefe final, la campaña en solitario sigue con todo el mapa abierto\nCorregido: el menú de atrás ya no responde a los clics",
+  "ja": "最後のボスを一新：体力バーごとに違う戦い\nボスを倒すと次の地への壁がすべて崩れる\n最後のボスの後も、ソロのキャンペーンは全マップ開放で続く\n修正：後ろのメニューがクリックに反応しなくなった"
  },
  "windows": {
-  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.28/MarchOfBones-Windows.zip",
-  "sha256": "f7113d4deef006d72e0a4657ea267a7daa705465530dc163dc3369ad56fad38a",
-  "tamanho": 128347017
+  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.29/MarchOfBones-Windows.zip",
+  "sha256": "7a5a67e9ec485b08715adf374657eb0dc91fb29558db707d2df3cbccb2e68424",
+  "tamanho": 128351836
  },
  "android": {
-  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.28/MarchOfBones-Android.apk",
-  "sha256": "c64d25d665e6dd1fdd53e29a4a05b7c123886b8406c4d13bc4398f6d8e5b98f5",
-  "tamanho": 116518378
+  "url": "https://github.com/Athyrson007/march-of-bones/releases/download/v0.29/MarchOfBones-Android.apk",
+  "sha256": "381a02d27b7f23101a8232092114eb236b6e6a26e2b077c28b222591dd755d3f",
+  "tamanho": 116523570
  }
 }
